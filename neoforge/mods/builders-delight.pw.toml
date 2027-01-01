@@ -1,0 +1,13 @@
+name = "Builder's Delight"
+filename = "BuildersDelight-1.21.1-v.1.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CAASGC7r/versions/QbIszSY1/BuildersDelight-1.21.1-v.1.5.0.jar"
+hash-format = "sha512"
+hash = "f9379263bd1ee623d567bc8ca5225fecac0d08f5f289fdd50d3c197eeaeb3dca7cb31261d85be20d29d77453deff219dedcd346e297920e2e22911160510ae1b"
+
+[update]
+[update.modrinth]
+mod-id = "CAASGC7r"
+version = "QbIszSY1"
