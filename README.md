@@ -10,6 +10,7 @@ You don't need to touch the files in this repo: each server's Prism Launcher ins
 | Server | Version | Address in Minecraft | Prism instance (import URL) |
 |---|---|---|---|
 | **fabric** | Fabric 26.4.1 | `localhost` | `https://github.com/Nathan5563/mc/raw/main/fabric/instance.zip` |
+| **neoforge** | NeoForge 1.21.1 | `localhost:25566` | `https://github.com/Nathan5563/mc/raw/main/neoforge/instance.zip` |
 
 ## 1. Set up the game (one time per server)
 
@@ -28,7 +29,7 @@ The Zoo firewall only lets SSH through, so you connect through an SSH tunnel. On
 1. Turn on the Yale VPN, unless you're on campus.
 2. Open a terminal (Windows: PowerShell; Mac: Terminal) and run this, with your own netid in place of `NETID`:
    ```
-   ssh -N -L 25565:localhost:25565 NETID@tick.zoo.cs.yale.edu
+   ssh -N -L 25565:localhost:25565 -L 25566:localhost:25566 NETID@tick.zoo.cs.yale.edu
    ```
    Log in with your Zoo password (and Duo if asked). After that it **looks frozen. That's normal.** Leave the window open while you play.
 3. In Minecraft, go to **Multiplayer → Add Server** and enter the server's **address** from the table. Join.
@@ -37,7 +38,7 @@ When you're done, close the game and press **Ctrl-C** in the terminal.
 
 If `tick` is acting up, you can tunnel through any Zoo machine instead:
 ```
-ssh -N -L 25565:tick.zoo.cs.yale.edu:25565 NETID@node.zoo.cs.yale.edu
+ssh -N -L 25565:tick.zoo.cs.yale.edu:25565 -L 25566:tick.zoo.cs.yale.edu:25566 NETID@node.zoo.cs.yale.edu
 ```
 
 ## Troubleshooting
