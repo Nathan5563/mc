@@ -9,8 +9,8 @@ You don't need to touch the files in this repo: each server's Prism Launcher ins
 
 | Server | Version | Address in Minecraft | Prism instance (import URL) |
 |---|---|---|---|
-| **fabric** | Fabric 26.4.1 | `localhost` | `https://github.com/Nathan5563/mc/raw/main/fabric/instance.zip` |
-| **neoforge** | NeoForge 1.21.1 | `localhost:25566` | `https://github.com/Nathan5563/mc/raw/main/neoforge/instance.zip` |
+| **fabric** | Fabric 26.4.1 | `localhost` | `https://github.com/Nathan5563/mc/raw/main/fabric/zoo-fabric.zip` |
+| **neoforge** | NeoForge 1.21.1 | `localhost:25566` | `https://github.com/Nathan5563/mc/raw/main/neoforge/zoo-neoforge.zip` |
 
 ## 1. Set up the game (one time per server)
 
